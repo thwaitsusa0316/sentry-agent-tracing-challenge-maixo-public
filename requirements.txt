@@ -1,0 +1,5 @@
+sentry-sdk>=3.0.0
+pytest>=8.0.0
+pillow>=10.0.0
+f5-tts-mlx>=0.2.0
+mlx>=0.20.0

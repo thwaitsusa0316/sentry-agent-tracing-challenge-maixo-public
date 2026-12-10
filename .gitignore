@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+deliverables/demo/_stephen4_ref_8s.wav
+deliverables/demo/audio_v3/*_raw.wav
+deliverables/demo/audio_v3/*_c*.wav
+deliverables/demo/audio_v4_qwen3/*_s*.wav
+deliverables/demo/audio_v7_qwen3/*_s*.wav
+deliverables/demo/voice_tests/
+
+# Regenerable demo build intermediates (scripts/build_demo_assets.py recreates them)
+deliverables/demo/_segments/
+deliverables/demo/audio/*_raw.wav
+# Owner voice reference clip: private biometric sample, never commit
+deliverables/demo/_owner_ref_8s.wav

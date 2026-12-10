@@ -1,0 +1,69 @@
+{
+  "timestamp_mt": "2026-12-10 09:25:15 MST",
+  "organization": "316-global",
+  "project": "maixo-sentry-challenge",
+  "platform": "python",
+  "backend": "ollama",
+  "model": "qwen2.5-coder:7b-instruct",
+  "benchmark_type": "warm_apples_to_apples_local_open_weight",
+  "sentry_project_url": "https://316-global.sentry.io/settings/projects/maixo-sentry-challenge/",
+  "verified_project_flags": {
+    "firstTransactionEvent": true,
+    "hasInsightsAgentMonitoring": true,
+    "hasAiConversations": true,
+    "total_spans_verified": 55,
+    "span_ops_verified": [
+      "gen_ai.invoke_agent",
+      "gen_ai.chat",
+      "gen_ai.execute_tool",
+      "gen_ai.handoff",
+      "http.client"
+    ]
+  },
+  "live_traces": {
+    "broken": {
+      "trace_id": "9ec86fbfca784640a2fa66ef76b3f368",
+      "conversation_id": "maixo-conv-3f50aee1",
+      "sentry_span_duration_ms": 3711.30,
+      "wall_duration_ms": 3815.66,
+      "model_calls": 4,
+      "tool_calls": 4,
+      "failed_tool_calls": 3,
+      "handoffs": 3,
+      "input_tokens": 2072,
+      "output_tokens": 76,
+      "total_tokens": 2148,
+      "status": "recovered_after_retries"
+    },
+    "fixed": {
+      "trace_id": "3403d87acb1f43cb959cadf1560044ae",
+      "conversation_id": "maixo-conv-9aa041b0",
+      "sentry_span_duration_ms": 514.06,
+      "wall_duration_ms": 729.23,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "failed_tool_calls": 0,
+      "handoffs": 1,
+      "input_tokens": 47,
+      "output_tokens": 33,
+      "total_tokens": 80,
+      "status": "passed_first_try"
+    }
+  },
+  "measured_delta": {
+    "token_reduction": 2068,
+    "token_reduction_pct": 96.3,
+    "sentry_latency_reduction_ms": 3197.24,
+    "sentry_latency_reduction_pct": 86.1,
+    "sentry_speedup_x": 7.2,
+    "failed_tool_calls_eliminated": 3,
+    "handoffs_reduced_from_to": [3, 1]
+  },
+  "verified_issue": {
+    "id": "7893025093",
+    "short_id": "MAIXO-SENTRY-CHALLENGE-1",
+    "title": "ValueError: Invalid tool payload: 'target_path' (str) and 'checks' (list) are required.",
+    "permalink": "https://316-global.sentry.io/issues/7893025093/",
+    "readable_python_stack_trace": true
+  }
+}
