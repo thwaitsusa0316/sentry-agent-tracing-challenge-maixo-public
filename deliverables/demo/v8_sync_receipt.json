@@ -1,0 +1,145 @@
+{
+  "video": "deliverables/demo/maixo_sentry_demo_v8.mp4",
+  "duration_s": 112.11,
+  "total_av_drift_ms": 6.51,
+  "max_segment_av_drift_ms": 19.06,
+  "size_bytes": 5541791,
+  "intra_slide_pause_s": 0.75,
+  "inter_slide_pause_s": 1.5,
+  "real_incident_receipt": "deliverables/usage/GROK_EXHAUSTION_REVIEW_2026-10-12.md",
+  "segments_count": 12,
+  "timeline": [
+    {
+      "segment": 0,
+      "slide_png": "v8_01_split_summary.png",
+      "sentence_index": 0,
+      "caption_text": "Without Sentry, a real runaway agent loop burned six hundred thirty-five million tokens and twelve thousand three hundred ninety failed calls in under ten hours, wiping out two full accounts.",
+      "start_s": 0.0,
+      "speech_end_s": 10.587,
+      "pause_after_s": 0.75,
+      "segment_end_s": 11.337,
+      "av_drift_ms": 16.87
+    },
+    {
+      "segment": 1,
+      "slide_png": "v8_01_split_summary.png",
+      "sentence_index": 1,
+      "caption_text": "In our controlled local reproduction with Sentry Agent Tracing and guardrails, we caught the retry pattern in seconds, cut tokens by ninety-six percent, and eliminated failed tool calls.",
+      "start_s": 11.337,
+      "speech_end_s": 21.376,
+      "pause_after_s": 1.5,
+      "segment_end_s": 22.876,
+      "av_drift_ms": 19.06
+    },
+    {
+      "segment": 2,
+      "slide_png": "v8_02_sentry_detects.png",
+      "sentence_index": 0,
+      "caption_text": "When we turned on Sentry Agent Tracing on a free local Qwen open-weight model, the hidden loop jumped off the screen in seconds.",
+      "start_s": 22.876,
+      "speech_end_s": 30.031,
+      "pause_after_s": 0.75,
+      "segment_end_s": 30.796,
+      "av_drift_ms": 15.21
+    },
+    {
+      "segment": 3,
+      "slide_png": "v8_02_sentry_detects.png",
+      "sentence_index": 1,
+      "caption_text": "Sentry flagged three red tool errors on the exact malformed argument, captured the readable Python issue, and showed three bounce handoffs snowballing prompt history to two thousand one hundred forty-eight tokens.",
+      "start_s": 30.796,
+      "speech_end_s": 43.199,
+      "pause_after_s": 1.5,
+      "segment_end_s": 44.716,
+      "av_drift_ms": 16.79
+    },
+    {
+      "segment": 4,
+      "slide_png": "v8_03_comparative.png",
+      "sentence_index": 0,
+      "caption_text": "Here is the side-by-side comparison on the exact same loaded local model.",
+      "start_s": 44.716,
+      "speech_end_s": 49.11,
+      "pause_after_s": 0.75,
+      "segment_end_s": 49.876,
+      "av_drift_ms": 15.81
+    },
+    {
+      "segment": 5,
+      "slide_png": "v8_03_comparative.png",
+      "sentence_index": 1,
+      "caption_text": "Before our guardrails, Sentry traced the broken loop at four model calls, three failed tools, three bounce handoffs, two thousand one hundred forty-eight tokens, and three point seven seconds.",
+      "start_s": 49.876,
+      "speech_end_s": 60.841,
+      "pause_after_s": 0.75,
+      "segment_end_s": 61.596,
+      "av_drift_ms": 4.92
+    },
+    {
+      "segment": 6,
+      "slide_png": "v8_03_comparative.png",
+      "sentence_index": 2,
+      "caption_text": "After fixing what Sentry exposed: one model call, zero errors, one clean handoff, eighty tokens, and half a second.",
+      "start_s": 61.596,
+      "speech_end_s": 68.274,
+      "pause_after_s": 0.75,
+      "segment_end_s": 69.036,
+      "av_drift_ms": 12.4
+    },
+    {
+      "segment": 7,
+      "slide_png": "v8_03_comparative.png",
+      "sentence_index": 3,
+      "caption_text": "Ninety-six percent fewer tokens and seven point two times faster.",
+      "start_s": 69.036,
+      "speech_end_s": 73.061,
+      "pause_after_s": 1.5,
+      "segment_end_s": 74.561,
+      "av_drift_ms": 4.6
+    },
+    {
+      "segment": 8,
+      "slide_png": "v8_04_fixed_trace.png",
+      "sentence_index": 0,
+      "caption_text": "Inside Sentry's trace and Conversations views, the before-and-after difference is unmistakable.",
+      "start_s": 74.561,
+      "speech_end_s": 79.964,
+      "pause_after_s": 0.75,
+      "segment_end_s": 80.721,
+      "av_drift_ms": 6.79
+    },
+    {
+      "segment": 9,
+      "slide_png": "v8_04_fixed_trace.png",
+      "sentence_index": 1,
+      "caption_text": "The broken run loops four times with red tool failures and growing context, while the fixed run validates the tool payload up front and passes cleanly on turn one.",
+      "start_s": 80.721,
+      "speech_end_s": 90.067,
+      "pause_after_s": 1.5,
+      "segment_end_s": 91.567,
+      "av_drift_ms": 6.5
+    },
+    {
+      "segment": 10,
+      "slide_png": "v8_05_prevent_next_time.png",
+      "sentence_index": 0,
+      "caption_text": "Most importantly, these four guardrails directly target the failure modes behind a runaway token wipeout.",
+      "start_s": 91.567,
+      "speech_end_s": 97.417,
+      "pause_after_s": 0.75,
+      "segment_end_s": 98.167,
+      "av_drift_ms": 0.5
+    },
+    {
+      "segment": 11,
+      "slide_png": "v8_05_prevent_next_time.png",
+      "sentence_index": 1,
+      "caption_text": "Pre-call schema validation catches bad tool keys before execution, a circuit breaker halts quota and retry storms immediately, compact handoffs stop context snowballs, and live Sentry traces alert us in minutes instead of after the budget is gone.",
+      "start_s": 98.167,
+      "speech_end_s": 111.322,
+      "pause_after_s": 0.75,
+      "segment_end_s": 112.087,
+      "av_drift_ms": 14.83
+    }
+  ]
+}
